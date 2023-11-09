@@ -1,0 +1,1 @@
+To See the Crafts of this Mod, Use the Mod: [Just Enough Items (JEI)](https://www.curseforge.com/minecraft/mc-mods/jei)
