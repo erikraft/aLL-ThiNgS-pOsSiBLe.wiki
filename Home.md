@@ -7,4 +7,6 @@ Welcome to the **WIKI aLL ThiNgS pOsSiBLe**
   <img src="https://i.ibb.co/c67w7hv/Discord-Bot-o-2.png" alt="Discord Button">
 </a>
 
-❗❗❗•Subscribe to my YouTube channel:  [ErikrafT](https://www.youtube.com/@ErikrafT)❗❗
+❗❗❗ Subscribe to my YouTube channel:  [ErikrafT](https://www.youtube.com/@ErikrafT) ❗❗❗
+
+〔🔗〕 My website: [www.erikraft.com](https://www.erikraft.com)
